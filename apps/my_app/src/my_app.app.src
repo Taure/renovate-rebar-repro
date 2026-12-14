@@ -1,0 +1,5 @@
+{application, my_app, [
+    {description, "Umbrella app for the Renovate rebar reproduction"},
+    {vsn, "0.1.0"},
+    {applications, [kernel, stdlib, jsone]}
+]}.
